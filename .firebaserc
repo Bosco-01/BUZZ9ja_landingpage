@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "weatherapp-78a70",
+    "build": "weatherapi-80949"
+  },
+  "targets": {},
+  "etags": {}
+}

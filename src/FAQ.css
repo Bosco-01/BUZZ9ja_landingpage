@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ============================================================
+   FAQ SECTION
+============================================================ */
+.faq-section {
+  background-color: #f5f0e8;
+  padding: 80px 0 100px;
+}
+
+.faq-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ── Header ── */
+.faq-header {
+  margin-bottom: 44px;
+}
+
+.faq-label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #4a7c5f;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.faq-heading {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  font-weight: 800;
+  color: #0f2218;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: 0;
+}
+
+/* ── Accordion list ── */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ── Single accordion item ── */
+.faq-item {
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+/* Trigger button */
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.faq-trigger:hover {
+  background-color: rgba(0, 0, 0, 0.015);
+}
+
+.faq-question {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f2218;
+  line-height: 1.4;
+}
+
+/* +/− icon */
+.faq-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid #d1fae5;
+  background-color: #f0fdf4;
+  color: #16a34a;
+  font-size: 18px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+  transition: background 0.2s, transform 0.2s;
+  user-select: none;
+}
+
+.faq-item--open .faq-icon {
+  background-color: #dcfce7;
+  transform: rotate(0deg);
+}
+
+/* Answer panel — smooth max-height transition */
+.faq-panel {
+  overflow: hidden;
+  transition: max-height 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq-answer {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0 24px 20px;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 640px) {
+  .faq-trigger {
+    padding: 16px 18px;
+  }
+
+  .faq-answer {
+    padding: 0 18px 16px;
+  }
+}
